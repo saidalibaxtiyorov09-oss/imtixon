@@ -1,0 +1,157 @@
+h2{
+    margin-right: 50px;
+    font-family: Circe;
+    font-weight: 700px;
+    font-style: Bold;
+    font-size: 20px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    display: block;
+    align-items: center;
+    padding-top: 90px;
+    gap: 20px;
+    justify-content: start;
+}
+
+h4{
+    margin-right: 50px;
+    font-family: Circe;
+    font-weight: 700px;
+    font-style: Bold;
+    font-size: 20px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    display: block;
+    align-items: center;
+    padding-top: 180px;
+    gap: 20px;
+    justify-content: start;
+}
+h5{
+       margin-right: 50px;
+    font-family: Circe;
+    font-weight: 700px;
+    font-style: Bold;
+    font-size: 20px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    display: block;
+    align-items: center;
+    padding-top: 180px;
+    padding-left: 150px;
+    gap: 20px;
+    justify-content: start; 
+}
+.chiziq{
+    margin-left: 15px;
+    margin-bottom: 5px;
+}
+.orta{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 0 auto;
+    padding-top: 90px;
+}
+.text{
+    padding-top: 50px;
+    width: 528px;
+    height: 266px;
+    font-family: Circe;
+    font-weight: 400px;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 140%;
+    letter-spacing: 0%;
+}
+h3{
+    font-family: Circe;
+    font-weight: 700px;
+    font-style: Bold;
+    font-size: 50px;
+    line-height: 120%;
+    letter-spacing: 0%;
+
+}
+.menu-box {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.menu-item {
+  width: 400px;
+  border: 1px solid var(--dumbil);
+  text-align: center;
+  position: relative;
+  overflow: visible; 
+}
+
+.menu-item img {
+  width: 100%;
+  transition: transform 0.5s ease;
+  display: block;
+}
+
+.menu-item:hover img {
+  transform: translateY(100px) scale(1.1);
+}
+
+.menu-text {
+  font-weight: bold;
+  margin: 15px 0;
+  position: absolute;
+  margin-left: 320px;
+  left: -250px;
+}
+.menu-texti {
+  font-weight: bold;
+  margin: 15px 0;
+  position: absolute;
+  right: 500px;
+  color: var(--la);
+}
+
+
+.podrobniy{
+    padding-top: 50px;
+    padding-left: 400px;
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    align-items: center;
+}
+.tugmala{
+    font-family: Circe;
+    font-weight: 700px;
+    font-style: Bold;
+    font-size: 20px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    border: 1px solid var(--dumbil);
+    background-color: transparent;
+    width: 163px;
+    height: 58px;
+    &:hover{
+        border: none;
+        background-color: var(--jaska);
+        color: var(--dumbil);
+    }
+}
+.tugmala a{
+    color: var(--qora);
+    &:hover{
+        color:var(--dumbil);
+    }
+}
+.map{
+    width: 1296px;
+    height: 590px;
+   padding-top: 50px;
+  margin-left: 150px;
+   padding-bottom: 50px;
+}

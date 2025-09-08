@@ -1,0 +1,15 @@
+.opshiy{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+footer{
+    
+    background-image: url(../img/Rectangle\ 47\ \(1\).png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.soz{
+    color:var(--dumbil);
+}

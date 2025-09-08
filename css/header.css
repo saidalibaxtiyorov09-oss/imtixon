@@ -1,0 +1,85 @@
+.header{
+    background-image: url(../img/Rectangle\ 30.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 700px;
+}
+
+.listla{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 60px;
+    margin-left: 700px;
+    color: var(--dumbil);
+    font-family: Circe;
+    font-weight: 400px;
+    font-style: Regular;
+    font-size: 20px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    padding-top: 50px;
+}
+.listla li a{
+    color: var(--dumbil);
+    font-size: 18px;
+    &:hover{
+        color: var(--ali);
+        transition: all 300ms ease;
+    }
+   
+}
+.tugma{
+    font-size: 15px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: var(--alixon);
+    width: 145px;
+    background-color: var(--jaska);
+    height: 42px;
+     transition: all 300ms ease;
+     &:hover{
+        color: var(--qora);
+        background-color: var(--jaska);
+         transition: all 300ms ease;
+    }
+}
+.tugma a{
+    color: var(--dumbil);
+     &:hover{
+        color: var(--qora);
+        background-color: var(--jaska);
+         transition: all 300ms ease;
+    }
+}
+h1{
+    padding-top: 350px;
+    padding-left: 150px;
+    font-family: Circe;
+    font-weight: 700px;
+    font-style: Bold;
+    font-size: 45px;
+    line-height: 140%;
+    color: var(--dumbil);
+    letter-spacing: 0%;
+
+}
+
+.positsion{
+    position: absolute;
+    bottom: 73px;
+    left: -3px;
+    background-image: url(../img/Rectangle\ 31.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 120px;
+    height: 701px;
+    padding: 50px;
+    display:flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}

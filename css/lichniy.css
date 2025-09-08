@@ -1,0 +1,115 @@
+.head{
+    background-image: url(../img/first-screen.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100vh;
+}
+.lichniykrish{
+    width: 416px;
+    height: 572px;
+    opacity: 1;
+    margin: 0 auto;
+    background-color: rgba(51, 51, 51, 1);
+}
+.logo{
+
+    padding-top: 70px;
+    padding-left: 0px;
+}
+.chiqish{
+    padding-bottom: 70px;
+    margin-left: 100px;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: url('background.jpg') no-repeat center center/cover; /* Fon rasmi */
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  background: #1c1c1c;
+  color: #fff;
+  padding: 30px;
+  width: 420px;
+  border-radius: 4px;
+  position: relative;
+  text-align: center;
+}
+.close {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 28px;
+  color: #c7a072;
+  cursor: pointer;
+}
+
+
+.logo {
+  font-family: 'Arial Black', sans-serif;
+  font-size: 32px;
+  color: #c7a072;
+  margin-bottom: 10px;
+}
+
+
+.title {
+  font-size: 18px;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+form input {
+  padding: 12px;
+  border: 1px solid #555;
+  background: transparent;
+  color: #fff;
+  font-size: 16px;
+  outline: none;
+}
+
+form input::placeholder {
+  color: #aaa;
+}
+
+.row {
+  display: flex;
+  gap: 15px;
+}
+
+.row input {
+  flex: 1;
+}
+
+.btn {
+  background: #c7a072;
+  color: #fff;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #b58d5f;
+}

@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');   
+@import url(./header.css);
+@import url(./section.css);
+@import url(./footer.css);
+@import url(./headercha.css);
+@import url(./sectioncha.css);
+@import url(./footercha.css);
+@import url(./headra.css);
+@import url(./sectra.css);
+@import url(./fotra.css);
+@import url(./lichniy.css);
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: "Inter", sans-serif;
+}
+.container{
+    max-width: 100%;
+    width: 85%;
+    margin: 0 auto;
+}
+:root{
+    --dumbil:white;
+    --jaska:rgba(181, 149, 113, 1);
+    --ali:blue;
+    --alixon:rgb(48, 105, 212);
+    --qora:black;
+    --ola:rgba(51, 51, 51, 1);
+    --la:red;
+    --a:rgb(223, 221, 221);
+    --och:rgba(255, 255, 255, 1);
+    --said:#eee;
+    --dabba:#444;
+    --hoshim:#222;
+    --tonka:#ddd;
+    --jonka:#777;
+}
